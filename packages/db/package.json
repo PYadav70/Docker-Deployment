@@ -1,0 +1,25 @@
+{
+  "name": "db",
+  "main": "index.ts",
+  "types": "index.ts",
+  "type": "module",
+  "exports": {
+    ".": "./index.ts"
+    
+  },
+  "private": true,
+  "scripts": {
+    "generate": "bunx prisma generate",
+    "prepare": "bunx prisma generate"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@prisma/client": "6.13.0",
+    "prisma": "^6.13.0"
+  }
+}
